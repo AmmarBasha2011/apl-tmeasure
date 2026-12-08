@@ -1,0 +1,20 @@
+{
+  "name": "tmeasure",
+  "package": "tmeasure",
+  "version": "1.0.0",
+  "title": "مكتبة tmeasure للغة APL",
+  "description": "مكتبة tmeasure للغة APL. كلمات عربية للغة APL تلف حزمة tmeasure.",
+  "entry": "tmeasure_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tmeasure"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tmeasure"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tmeasure"
+}
